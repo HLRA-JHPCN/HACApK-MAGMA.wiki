@@ -35,3 +35,12 @@ export LD_LIBRARY_PATH=/usr/apps.sp3/mpi/openmpi/1.8.2/i2013.1.046_cuda7.5/lib:$
 ```
 
 ## 実行
+実行時にも上記の環境設定（sourceとexport）は必要。
+あとはジョブスクリプト内で
+mpirun -n 1 -hostfile ${PBS_NODEFILE} ./bem-bb-SCM.out ./input_10ts.pbs
+とかやれば良い。
+ジョブ投入は
+t2sub -q G -W group_list=t2g-jh160041 -l select=1:ncpus=1:gpus=1 -l walltime=10:00 -N test ./job.sh
+みたいな感じで。
+
+上記は一番単純な1node1GPUの例。もう少し難しい設定はあとから追記予定。
