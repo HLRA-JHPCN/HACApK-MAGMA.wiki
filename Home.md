@@ -1,6 +1,6 @@
 Welcome to the HACApK-MAGMA wiki!
 
-# 試しにTSUBAME 2.5上で実行するための手順を記してみる
+# wiki機能のテストをかねてTSUBAME 2.5上で実行するための手順を記してみる
 ## magmaの準備
 1. magmaの入手
 
@@ -42,5 +42,6 @@ mpirun -n 1 -hostfile ${PBS_NODEFILE} ./bem-bb-SCM.out ./input_10ts.pbs
 ジョブ投入は
 t2sub -q G -W group_list=t2g-jh160041 -l select=1:ncpus=1:gpus=1 -l walltime=10:00 -N test ./job.sh
 みたいな感じで。
+100tsとかメモリサイズが少し大きくなる場合は:mem=6gbとか書いてあげると良い。（書かないと1gb扱いになってしまうのであふれる。）
 
 上記は一番単純な1node1GPUの例。もう少し難しい設定はあとから追記予定。
