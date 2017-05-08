@@ -21,7 +21,7 @@ make、必要に応じてmake install
 
 
 ## HACApK-MAGMAのmake
-1. 環境設定
+1. 環境設定とmake
 
 （上記のenv.tsubameの環境変数を適用した上で（順番はどちらが先でも良いかな？））
 以下のコマンドを実行したうえでmake -f Makefile.tsubameを実行
@@ -33,3 +33,5 @@ export LD_LIBRARY_PATH=/usr/apps.sp3/mpi/openmpi/1.6.5/i2013.1.046/lib:$LD_LIBRA
 export PATH=/usr/apps.sp3/mpi/openmpi/1.8.2/i2013.1.046_cuda7.5/bin:$PATH
 export LD_LIBRARY_PATH=/usr/apps.sp3/mpi/openmpi/1.8.2/i2013.1.046_cuda7.5/lib:$LD_LIBRARY_PATH
 ```
+
+## 実行
